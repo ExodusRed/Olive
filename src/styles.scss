@@ -1,0 +1,9 @@
+$base-color: rgb(107, 142, 35); // Olivedrab
+$base-shade: adjust-color($base-color, $red: -10, $green: -10, $blue: -10);
+
+
+
+body {
+    margin: 0;
+    background-color: olivedrab;
+}
