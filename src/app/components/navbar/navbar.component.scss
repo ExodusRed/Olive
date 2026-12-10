@@ -1,0 +1,23 @@
+$navbar-base: rgb(92, 127, 20);
+$navbar-shade: adjust-color($navbar-base, $red: -10, $green: -10, $blue: -10);
+
+
+.navbar {
+    display: flex;
+    justify-content: right;
+    background-color: $navbar-base;
+}
+
+.navbar-item {
+    border: 0;
+    background-color: $navbar-base;
+    border: $navbar-shade;
+}
+
+.navbar-item:hover {
+    background-color: adjust-color($navbar-base, $red: +20, $blue: +20, $green: +20);
+}
+
+.navbar-item:active {
+    background-color: adjust-color($navbar-base, $red: +40, $blue: +40, $green: +40);
+}
