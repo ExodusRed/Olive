@@ -1,0 +1,7 @@
+<div class="navbar">
+    @for (item of navbarItems; track item) {
+        <!-- <button class="navbar-item">{{item}}</button> -->
+        <a [routerLink]="item">{{item}}</a>
+
+    }
+</div>

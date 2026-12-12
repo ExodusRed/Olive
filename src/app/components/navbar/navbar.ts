@@ -1,12 +1,14 @@
 import { Component } from '@angular/core';
 import { NgFor } from '@angular/common';
+import { RouterLink } from '@angular/router';
+
 
 @Component({
   selector: 'navbar',
-  imports: [],
-  templateUrl: './navbar.component.html',
-  styleUrl: './navbar.component.scss'
+  imports: [RouterLink],
+  templateUrl: './navbar.html',
+  styleUrl: './navbar.scss'
 })
-export class NavbarComponent {
+export class Navbar {
   navbarItems: string[] = ['Products', 'About', 'Contact']
 }
