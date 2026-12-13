@@ -4,7 +4,7 @@ import { Navbar } from './components/navbar/navbar';
 
 @Component({
   imports: [RouterOutlet, Navbar],
-  selector: 'app-root',
+  selector: 'root',
   styleUrl: './app.scss',
   templateUrl: './app.html',
 })
