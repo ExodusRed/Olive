@@ -5,12 +5,22 @@ $navbar-shade: adjust-color($navbar-base, $red: -10, $green: -10, $blue: -10);
 .navbar {
     display: flex;
     justify-content: right;
+    border-radius: 0.25rem;
     background-color: $navbar-base;
 }
 
 .navbar-item {
     border: 0;
     background-color: $navbar-base;
+    // font-family: 'Courier New', Courier, monospace;
+    
+    // -webkit-tap-highlight-color: transparent;
+    text-decoration: none;
+    color: white;
+    // margin-left: 20px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
     border: $navbar-shade;
 }
 
